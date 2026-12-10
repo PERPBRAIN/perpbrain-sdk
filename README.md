@@ -2,6 +2,8 @@
 
 [![PERPBRAIN/perpbrain-sdk MCP server](https://glama.ai/mcp/servers/PERPBRAIN/perpbrain-sdk/badges/score.svg)](https://glama.ai/mcp/servers/PERPBRAIN/perpbrain-sdk)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-perpbrain-perpbrain-sdk-dca6ad42/badge.svg)](https://www.tensorblock.co/mcp/servers/github-perpbrain-perpbrain-sdk-dca6ad42)
+
 TypeScript SDK, MCP handler, examples, and receipt verifier for [PERPBRAIN](https://perpbrain.com): read-only Hyperliquid data, a book simulator, and owner limits for AI agents. Simulation receipts are verified and reproducible: anyone can re-derive a receipt from its inputs and get the same hashes.
 
 This repository has no mainnet order path, no exchange keys, and no publish workflow. Simulation output is labelled `SIMULATED`. See the [risk disclosure](https://perpbrain.com/legal/risk-disclosure).
