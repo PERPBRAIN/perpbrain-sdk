@@ -1,0 +1,13 @@
+---
+description: Use the PerpBrain MCP tools to research and simulate Hyperliquid perp decisions before any live order
+globs:
+alwaysApply: false
+---
+# PerpBrain (Hyperliquid perps, keyless)
+
+- PerpBrain tools only read public Hyperliquid data and simulate. There is no order tool; never ask the user for a private key or API key.
+- Before proposing a trade, call `funding` and `order_book` for the coin, then `simulate` with the decision on a closed-bar tape supplied in the call, or `paper` to run the guarded simulator on the live public book.
+- A refused decision does not come back as a normal result: the tool call returns an error result whose body carries `guard_violations`, `headroom` and `error`. Report which limit refused the decision, and do not resize to slip under it without the user saying so.
+- Call `get_limits` to show the headroom. Owner limits are limits the user sets; losses are still possible. A tool call can latch `trigger_kill_switch` but cannot clear it.
+- Use `get_cost_breakdown` to show fees, slippage and funding for the planned size. Use `link_fills` to bind real fills to a simulation receipt and `holding_receipt` for a holding-period receipt; receipts can be re-checked at https://perpbrain.com/verify.
+- Label every simulated number as SIMULATED. Do not describe results as advice or as a forecast.
