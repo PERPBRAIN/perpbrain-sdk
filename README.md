@@ -8,6 +8,8 @@ This repository has no mainnet order path, no exchange keys, and no publish work
 
 The PERPBRAIN hosted service and engine are not in this repository. This repository is the public client surface.
 
+Published packages: the MCP server and SDK are released from the main [PERPBRAIN repository](https://github.com/PERPBRAIN/perpbrain) as npm [`@perpbrain/sdk`](https://www.npmjs.com/package/@perpbrain/sdk), PyPI [`perpbrain`](https://pypi.org/project/perpbrain/), and MCP Registry `io.github.PERPBRAIN/perpbrain`. The `sdk/` tree in this repository (`@perpbrain/sdk` 0.1.0-rc1, marked private) is the earlier, unpublished client build.
+
 ## What is here
 
 | Path | Role |
