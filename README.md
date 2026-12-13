@@ -195,4 +195,4 @@ Report a vulnerability as described in [SECURITY.md](SECURITY.md). Contribution 
 
 MIT. Copyright (c) 2026 GVNR DAO LLC. See [LICENSE](LICENSE).
 
-PerpBrain is an official project of GVNR DAO LLC, a Marshall Islands DAO LLC (registration number 10115-24). Simulation only, labelled `SIMULATED`; no live trading.
+Simulation only, labelled `SIMULATED`; no live trading.
